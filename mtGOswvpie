@@ -1,0 +1,23 @@
+```python
+import random
+
+def generate_random_numbers():
+    random_numbers = []
+    for _ in range(10):
+        random_numbers.append(random.randint(1, 100))
+    return random_numbers
+
+def find_max_min_sum(numbers):
+    max_num = max(numbers)
+    min_num = min(numbers)
+    sum_num = sum(numbers)
+    return max_num, min_num, sum_num
+
+random_numbers = generate_random_numbers()
+max_num, min_num, sum_num = find_max_min_sum(random_numbers)
+
+print(f"Random numbers: {random_numbers}")
+print(f"Max number: {max_num}")
+print(f"Min number: {min_num}")
+print(f"Sum of numbers: {sum_num}")
+```
